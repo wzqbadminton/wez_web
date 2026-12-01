@@ -27,9 +27,36 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="preconnect" href="https://images.unsplash.com" />
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/assets/css/styles.css?v=6" />
+<link rel="stylesheet" href="/assets/css/styles.css?v=12" />
 </head>
 <body>
+
+<dialog class="holiday-intro" id="holiday-intro" aria-labelledby="holiday-intro-title" aria-describedby="holiday-intro-message">
+  <div class="holiday-intro-content">
+    <p class="holiday-intro-brand">WZQ BADMINTON CLUB</p>
+    <div class="holiday-intro-star" aria-hidden="true">&#10022;</div>
+    <h2 id="holiday-intro-title" data-en="Merry Christmas">圣诞快乐</h2>
+    <p id="holiday-intro-message" data-en="Wishing you joy, health and a wonderful season.">愿你平安喜乐，尽享美好佳节。</p>
+    <button class="holiday-intro-enter" id="holiday-intro-enter" type="button" data-en="Enter website">进入网站</button>
+  </div>
+</dialog>
+
+<div class="holiday-snow" aria-hidden="true">
+  <span style="--x: 4%; --duration: 13s; --delay: -2s;">&#10052;</span>
+  <span style="--x: 11%; --duration: 16s; --delay: -9s;">&#10053;</span>
+  <span style="--x: 18%; --duration: 12s; --delay: -5s;">&#10052;</span>
+  <span style="--x: 25%; --duration: 17s; --delay: -14s;">&#10053;</span>
+  <span style="--x: 32%; --duration: 14s; --delay: -7s;">&#10052;</span>
+  <span style="--x: 39%; --duration: 18s; --delay: -3s;">&#10053;</span>
+  <span style="--x: 46%; --duration: 13s; --delay: -10s;">&#10052;</span>
+  <span style="--x: 53%; --duration: 16s; --delay: -6s;">&#10053;</span>
+  <span style="--x: 60%; --duration: 15s; --delay: -12s;">&#10052;</span>
+  <span style="--x: 67%; --duration: 18s; --delay: -5s;">&#10053;</span>
+  <span style="--x: 74%; --duration: 12s; --delay: -8s;">&#10052;</span>
+  <span style="--x: 81%; --duration: 17s; --delay: -13s;">&#10053;</span>
+  <span style="--x: 88%; --duration: 14s; --delay: -4s;">&#10052;</span>
+  <span style="--x: 95%; --duration: 16s; --delay: -11s;">&#10053;</span>
+</div>
 
 <nav>
   <div class="nav-inner">
@@ -53,6 +80,23 @@
     </div>
   </div>
 </nav>
+
+<div class="holiday-banner" id="holiday-banner" hidden>
+  <div class="holiday-banner-inner">
+    <div class="holiday-message">
+      <span class="holiday-star" aria-hidden="true">&#10022;</span>
+      <div>
+        <p class="holiday-kicker">WZQ BADMINTON CLUB</p>
+        <p class="holiday-greeting" data-en="Merry Christmas from our team to yours">WZQ 祝大家圣诞快乐</p>
+      </div>
+    </div>
+    <div class="holiday-countdown" id="holiday-countdown" hidden>
+      <span class="holiday-countdown-number" id="holiday-days"></span>
+      <span class="holiday-countdown-label" id="holiday-countdown-label" data-en="days until<br>Christmas">天后<br>就是圣诞节</span>
+    </div>
+    <p class="holiday-wishes" id="holiday-wishes" data-en="Wishing you joy on and off the court" hidden>愿大家在球场内外都充满快乐</p>
+  </div>
+</div>
 
 <section id="team-camp" class="summer-banner fade-in">
   <div class="summer-banner-inner">
@@ -672,6 +716,7 @@
 <script src="/assets/js/i18n.js?v=2" defer></script>
 <script src="/assets/js/gallery.js?v=4" defer></script>
 <script src="/assets/js/main.js?v=3" defer></script>
+<script src="/assets/js/holiday.js?v=5" defer></script>
 
 </body>
 </html>
