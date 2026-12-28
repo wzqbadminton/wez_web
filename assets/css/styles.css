@@ -59,46 +59,7 @@ nav {
 .nav-cta { background: var(--accent) !important; color: white !important; padding: 10px 18px !important; border-radius: 8px !important; }
 .nav-cta:hover { background: #c52a37 !important; color: white !important; }
 
-.spring-banner {
-  max-width: var(--max);
-  margin: 16px auto 0;
-  padding: 0 24px;
-}
-.spring-banner-inner {
-  background:
-    linear-gradient(135deg, rgba(31,122,77,0.09), rgba(212,160,23,0.08)),
-    var(--paper);
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  box-shadow: var(--shadow-sm);
-  padding: 28px;
-}
-.spring-banner-inner h2 {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: clamp(34px, 5vw, 52px);
-  line-height: 1;
-  letter-spacing: 1px;
-  color: var(--ink);
-}
-.spring-banner-inner p {
-  color: var(--ink-soft);
-  font-size: 16px;
-  margin-top: 12px;
-}
-.spring-links { display: none; flex-wrap: wrap; gap: 8px 24px; margin-top: 12px; }
-.spring-links a { color: var(--court-dark); font-weight: 700; text-underline-offset: 4px; }
 #schedule, #pricing { scroll-margin-top: 80px; }
-.spring-chip {
-  display: inline-flex;
-  background: var(--court);
-  color: #fff;
-  border-radius: 999px;
-  padding: 6px 14px;
-  font-family: 'Bebas Neue', sans-serif;
-  letter-spacing: 2px;
-  font-size: 13px;
-  margin-bottom: 14px;
-}
 
 .hero {
   position: relative; overflow: hidden;
@@ -485,9 +446,6 @@ footer .powered-by strong { color: rgba(255,255,255,0.75); font-weight: 700; let
 @media (max-width: 760px) {
   #schedule, #pricing { scroll-margin-top: 140px; }
   .nav-links a:not(.nav-cta):not(.nav-icon) { display: none; }
-  .spring-links { display: flex; }
-  .spring-banner { margin-top: 10px; padding: 0 12px; }
-  .spring-banner-inner { padding: 18px; }
   .about-grid { grid-template-columns: 1fr; }
   .about-image { aspect-ratio: 4/3; }
   section { padding: 60px 18px; }
