@@ -59,35 +59,35 @@ nav {
 .nav-cta { background: var(--accent) !important; color: white !important; padding: 10px 18px !important; border-radius: 8px !important; }
 .nav-cta:hover { background: #c52a37 !important; color: white !important; }
 
-.summer-banner {
+.spring-banner {
   max-width: var(--max);
   margin: 16px auto 0;
   padding: 0 24px;
 }
-.summer-banner-inner {
+.spring-banner-inner {
   background:
-    linear-gradient(135deg, rgba(31,122,77,0.07), rgba(230,57,70,0.09)),
+    linear-gradient(135deg, rgba(31,122,77,0.09), rgba(212,160,23,0.08)),
     var(--paper);
   border: 1px solid var(--line);
   border-radius: 18px;
   box-shadow: var(--shadow-sm);
   padding: 28px;
 }
-.summer-banner-head h2 {
+.spring-banner-inner h2 {
   font-family: 'Bebas Neue', sans-serif;
   font-size: clamp(34px, 5vw, 52px);
   line-height: 1;
   letter-spacing: 1px;
   color: var(--ink);
 }
-.summer-banner-head p {
+.spring-banner-inner p {
   color: var(--ink-soft);
   font-size: 16px;
   margin-top: 12px;
 }
-.summer-chip {
+.spring-chip {
   display: inline-flex;
-  background: var(--accent);
+  background: var(--court);
   color: #fff;
   border-radius: 999px;
   padding: 6px 14px;
@@ -95,77 +95,6 @@ nav {
   letter-spacing: 2px;
   font-size: 13px;
   margin-bottom: 14px;
-}
-.summer-grid {
-  margin-top: 22px;
-  display: grid;
-  gap: 16px;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-}
-.summer-card {
-  background: rgba(255,255,255,0.8);
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  padding: 18px;
-}
-.summer-card h3 {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 24px;
-  letter-spacing: 1px;
-  margin-bottom: 10px;
-}
-.summer-card ul {
-  list-style: none;
-  display: grid;
-  gap: 8px;
-}
-.summer-card li {
-  color: var(--ink-soft);
-  font-size: 14px;
-  padding-left: 12px;
-  position: relative;
-}
-.summer-card li::before {
-  content: '';
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: var(--accent);
-  position: absolute;
-  left: 0;
-  top: 10px;
-}
-.summer-card strong {
-  color: var(--ink);
-}
-.summer-note {
-  margin-top: 12px;
-  color: var(--muted);
-  font-size: 13px;
-}
-.summer-location {
-  color: var(--ink);
-  font-weight: 700;
-  line-height: 1.5;
-}
-.summer-actions {
-  margin-top: 16px;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-.summer-actions .btn {
-  padding: 11px 16px;
-  font-size: 12px;
-}
-.summer-actions .btn-outline {
-  border-color: var(--line);
-  color: var(--ink);
-}
-.summer-actions .btn-outline:hover {
-  border-color: var(--accent);
-  color: var(--accent);
-  background: #fff;
 }
 
 .hero {
@@ -391,10 +320,29 @@ section { max-width: var(--max); margin: 0 auto; padding: 90px 24px; }
 .price-card .pamount { font-family: 'Bebas Neue', sans-serif; font-size: 46px; color: var(--accent); line-height: 1; }
 .price-card .pamount small { font-size: 18px; color: var(--ink-soft); font-family: 'Manrope', sans-serif; }
 .price-card .punit { color: var(--muted); font-size: 13px; margin-top: 8px; }
+.group-price-card { padding: 26px 22px; }
+.group-price-card .ptype { margin-bottom: 12px; }
+.group-rates { text-align: left; }
+.group-rate {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink-soft);
+  font-size: 13px;
+}
+.group-rate:last-child { border-bottom: 0; }
+.group-rate strong { color: var(--accent); white-space: nowrap; font-size: 18px; }
+.group-rate small { color: var(--muted); font-size: 11px; font-weight: 500; }
+.group-price-card .punit { border-top: 1px solid var(--line); padding-top: 12px; }
 .pricing-notes {
   background: white; border-left: 4px solid var(--accent); padding: 18px 24px;
   margin-top: 28px; color: var(--ink-soft); font-size: 14px; line-height: 2; border-radius: 8px;
 }
+.pricing-notes ol { padding-left: 22px; margin-top: 6px; }
+.pricing-notes li { padding-left: 4px; }
 
 .results-section { background: white; }
 .results-wrap { max-width: var(--max); margin: 0 auto; padding: 90px 24px; }
@@ -533,9 +481,8 @@ footer .powered-by strong { color: rgba(255,255,255,0.75); font-weight: 700; let
 
 @media (max-width: 760px) {
   .nav-links a:not(.nav-cta):not(.nav-icon) { display: none; }
-  .summer-banner { margin-top: 10px; padding: 0 12px; }
-  .summer-banner-inner { padding: 18px; }
-  .summer-grid { grid-template-columns: 1fr; }
+  .spring-banner { margin-top: 10px; padding: 0 12px; }
+  .spring-banner-inner { padding: 18px; }
   .about-grid { grid-template-columns: 1fr; }
   .about-image { aspect-ratio: 4/3; }
   section { padding: 60px 18px; }
