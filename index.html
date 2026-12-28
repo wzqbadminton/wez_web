@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="preconnect" href="https://images.unsplash.com" />
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/assets/css/styles.css?v=16" />
+<link rel="stylesheet" href="/assets/css/styles.css?v=17" />
 </head>
 <body>
 
@@ -53,9 +53,27 @@
   </div>
 </nav>
 
+<dialog id="new-year-intro" aria-labelledby="new-year-title">
+  <div class="fireworks" aria-hidden="true"></div>
+  <div class="new-year-content">
+    <div class="eyebrow">WZQ BADMINTON CLUB</div>
+    <div class="new-year-number">2027</div>
+    <h2 id="new-year-title" data-en="Happy New Year!">新年快乐！</h2>
+    <p data-en="Here’s to new friends, great rallies and more time on court.">新的一年，愿你结识新球友，打出更多精彩好球！</p>
+    <form method="dialog">
+      <button class="btn" data-en="Enter website →">进入网站 →</button>
+    </form>
+  </div>
+</dialog>
+
 <div class="hero">
+  <div class="fireworks" aria-hidden="true"></div>
   <div class="hero-inner">
     <div class="eyebrow">PROFESSIONAL BADMINTON COACHING</div>
+    <div class="new-year-message">
+      <span id="new-year-countdown"></span>
+      <span id="new-year-wishes" data-en="Happy New Year 2027!">2027 新年快乐！</span>
+    </div>
     <h1>
       Train Like<br/>
       a <span class="underline accent">Champion</span>
@@ -651,6 +669,7 @@
 <script src="/assets/js/i18n.js?v=2" defer></script>
 <script src="/assets/js/gallery.js?v=4" defer></script>
 <script src="/assets/js/main.js?v=3" defer></script>
+<script src="/assets/js/new-year.js?v=1" defer></script>
 
 </body>
 </html>

@@ -61,6 +61,50 @@ nav {
 
 #schedule, #pricing { scroll-margin-top: 80px; }
 
+#new-year-intro {
+  position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none;
+  border: 0; padding: 24px; color: white; text-align: center;
+  background: radial-gradient(ellipse at 50% 110%, #265568, transparent 65%), #091831;
+}
+#new-year-intro[open] { display: grid; place-items: center; }
+#new-year-intro::backdrop { background: #091831; }
+.new-year-content { position: relative; }
+.new-year-content .eyebrow { color: #ffe3a1; letter-spacing: 3px; }
+.new-year-content .eyebrow::before, .new-year .hero .eyebrow { display: none; }
+.new-year-number {
+  font: 700 clamp(74px, 21vw, 220px)/1 'Bebas Neue', sans-serif;
+  color: #ffe3a1; letter-spacing: 0.04em; text-shadow: 0 0 48px #ffbe532e;
+}
+.new-year-content h2 { font-size: clamp(28px, 5vw, 52px); }
+.new-year-content p { margin: 12px auto 30px; max-width: 34em; color: #e1ebf6; }
+.new-year-content .btn { background: #ffe3a1; color: #091831; cursor: pointer; }
+.new-year-message, .fireworks { display: none; }
+.new-year .new-year-message { display: block; margin-bottom: 20px; color: #ffe3a1; font-size: 22px; font-weight: 700; }
+.new-year .hero {
+  background-image: linear-gradient(120deg, #091831f5, #123959bf), url('/pic/gallery-01.jpg');
+  border-color: #efbc64;
+}
+.new-year .hero h1 .accent { color: #ffe3a1; border-color: #efbc64; }
+.new-year .fireworks { display: block; position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.fireworks::before, .fireworks::after {
+  content: ''; position: absolute; width: clamp(180px, 36vw, 560px); aspect-ratio: 1;
+  right: -3%; top: -8%; color: #ffda80;
+  background: repeating-conic-gradient(currentColor 0deg 0.8deg, transparent 1deg 12deg);
+  -webkit-mask-image: radial-gradient(transparent 10%, black 28%, transparent 30% 36%, black 48%, transparent 61%);
+  mask-image: radial-gradient(transparent 10%, black 28%, transparent 30% 36%, black 48%, transparent 61%);
+  animation: firework-burst 3s ease-out infinite;
+}
+.fireworks::after { top: auto; bottom: -12%; right: 22%; color: #97dfff; animation-delay: -1.5s; }
+#new-year-intro .fireworks::after { left: -5%; }
+@keyframes firework-burst {
+  0% { opacity: 0; transform: scale(0.1); }
+  22% { opacity: 0.85; }
+  85%, 100% { opacity: 0; transform: translateY(12%) scale(1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fireworks::before, .fireworks::after { animation: none; opacity: 0.32; }
+}
+
 .hero {
   position: relative; overflow: hidden;
   background:
